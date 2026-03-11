@@ -1,0 +1,19 @@
+income_shift:
+  feature: AMT_INCOME_TOTAL
+  quantile: 0.7
+
+age_shift:
+  feature: DAYS_BIRTH
+  quantile: 0.7
+
+risk_score_shift:
+  feature: EXT_SOURCE_1
+  quantile: 0.7
+
+missingness_shift:
+  feature: AMT_INCOME_TOTAL
+  frac: 0.2
+
+noise_shift:
+  feature: AMT_INCOME_TOTAL
+  noise_std: 0.1
